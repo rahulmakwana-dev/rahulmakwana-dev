@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Rahul Makwana 👋</h1>
 
-<h3 align="center">Full Stack Developer (MERN) · Building Setuve — QR ordering for restaurants & cafés</h3>
+<h3 align="center">Full Stack Developer (MERN) · Building Setuve — QR ordering platform for restaurants, cafés, hotels & more</h3>
 
 <p align="center">
   <a href="https://workrahulmakwana-rgb.github.io/rahulmakwana/">🌐 Portfolio</a> ·
@@ -14,7 +14,7 @@
 
 I'm a full stack developer from **Bhavnagar, Gujarat, India** with **4 years of experience** building web products with the MERN stack across 3 companies.
 
-Right now I'm building my own startup, **Setuve** — a QR ordering system for restaurants & cafés. A customer scans the QR on their table, the order goes straight to the kitchen, and the owner runs tables, staff, bills and promotions from one dashboard. I talk to restaurant owners every week, so everything I build starts from a real problem they actually have.
+Right now I'm building my own startup, **Setuve** — a QR ordering platform for hospitality & service businesses — restaurants, cafés, hotels and more. A customer or guest scans the QR at their table or in their room, the order goes straight to the kitchen, and the owner runs tables, staff, bills and promotions from one dashboard. I talk to business owners every week, so everything I build starts from a real problem they actually have.
 
 - 🔭 Currently building: **Setuve** (Next.js · Express · TypeScript · MySQL + Prisma)
 - 💼 Previously: Cirkle Studio · Infikey Technologies · Syndell Technologies
@@ -28,7 +28,7 @@ Right now I'm building my own startup, **Setuve** — a QR ordering system for r
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| **Setuve** | QR table-ordering system for restaurants & cafés — scan-to-order, live kitchen updates, shared running bills, staff roles, promotions & ordering analytics. Multi-tenant SaaS, live in production. *(private codebase)* | Next.js 16 · React 19 · Express 5 · TypeScript · MySQL · Prisma · Zod |
+| **Setuve** | QR ordering system for restaurants, cafés, hotels & more — table & room scan-to-order, live kitchen updates, shared running bills, staff roles, promotions & ordering analytics. Multi-tenant SaaS, live in production. *(private codebase)* | Next.js 16 · React 19 · Express 5 · TypeScript · MySQL · Prisma · Zod |
 | **Digital Wedding Invitations** | A small product I sell: mobile-first digital wedding invitations that guests open from a link — no app, no printing cost for the couple. | React · Mobile-first web |
 | **Stone Stock Pro Server** | Backend server for stone inventory & stock management. *(in progress)* | Node.js · Express |
 
@@ -44,6 +44,6 @@ Right now I'm building my own startup, **Setuve** — a QR ordering system for r
 
 ### What I'm looking for
 
-Real products, real users. I connect best with **founders and business owners** who need a web product built properly — and I'm always up for a conversation about restaurants, SaaS, or building in public.
+Real products, real users. I connect best with **founders and business owners** who need a web product built properly — and I'm always up for a conversation about hospitality, SaaS, or building in public.
 
 <p align="center"><i>Building in public, one honest day at a time.</i></p>
