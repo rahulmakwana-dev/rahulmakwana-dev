@@ -3,7 +3,7 @@
 <h3 align="center">Full Stack Developer (MERN) · Building Setuve — QR ordering for restaurants & cafés</h3>
 
 <p align="center">
-  <a href="https://workrahulmakwana-rgb.github.io">🌐 Portfolio</a> ·
+  <a href="https://workrahulmakwana-rgb.github.io/rahulmakwana/">🌐 Portfolio</a> ·
   <a href="https://x.com/_rahulmak_">𝕏 @_rahulmak_</a> ·
   <a href="mailto:work.rahul.makwana@gmail.com">✉️ work.rahul.makwana@gmail.com</a>
 </p>
